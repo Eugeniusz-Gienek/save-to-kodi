@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Save to Kodi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "__MSG_description__",
   "default_locale": "en",
   "homepage_url": "https://github.com/Eugeniusz-Gienek/kodi-addons",
@@ -39,10 +39,13 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "save-to-kodi@eugeniusz-gienek.github.io",
-      "strict_min_version": "142.0",
+      "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": ["browsingActivity"]
       }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
     }
   }
 }
