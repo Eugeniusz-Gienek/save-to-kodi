@@ -1,0 +1,269 @@
+{
+  "description": {
+    "message": "Зберігає відео з YouTube, яке ви дивитеся, у бібліотеку кліпів вашого Kodi. Один клік, через доповнення YouTube Cast Receiver для Kodi."
+  },
+  "button": {
+    "message": "Зберегти в бібліотеку Kodi"
+  },
+  "menu": {
+    "message": "Зберегти в бібліотеку Kodi"
+  },
+  "settings": {
+    "message": "Налаштування"
+  },
+  "openSettings": {
+    "message": "Відкрити налаштування"
+  },
+  "queue": {
+    "message": "У черзі"
+  },
+  "recent": {
+    "message": "Завершені"
+  },
+  "noVideo": {
+    "message": "У цій вкладці немає відео з YouTube"
+  },
+  "noVideoHint": {
+    "message": "Відкрийте відео й натисніть тут ще раз або клацніть правою кнопкою посилання на відео."
+  },
+  "save": {
+    "message": "Зберегти"
+  },
+  "saveAgain": {
+    "message": "Зберегти ще раз"
+  },
+  "asking": {
+    "message": "Запитую Kodi…"
+  },
+  "folder": {
+    "message": "Kodi питає на телевізорі, яка тека є вашою бібліотекою. Виберіть її там; це питання лише одноразове."
+  },
+  "saved": {
+    "message": "У бібліотеці"
+  },
+  "stopped": {
+    "message": "Не збережено, ви це зупинили"
+  },
+  "savedBefore": {
+    "message": "Уже в бібліотеці як $1"
+  },
+  "stop": {
+    "message": "Зупинити збереження"
+  },
+  "takeOff": {
+    "message": "Прибрати з черги"
+  },
+  "takeOffShort": {
+    "message": "Стоп"
+  },
+  "tryAgain": {
+    "message": "Спробувати ще раз"
+  },
+  "howToInstall": {
+    "message": "Як його встановити"
+  },
+  "turnOn": {
+    "message": "Увімкнути"
+  },
+  "waiting": {
+    "message": "Чекає своєї черги"
+  },
+  "step_looking": {
+    "message": "Пошук"
+  },
+  "step_video": {
+    "message": "Завантаження відео"
+  },
+  "step_audio": {
+    "message": "Завантаження звуку"
+  },
+  "step_convert": {
+    "message": "Перетворення на HEVC"
+  },
+  "step_repack": {
+    "message": "Пакування в MKV"
+  },
+  "step_tagging": {
+    "message": "Додавання тегів"
+  },
+  "step_library": {
+    "message": "Додавання до бібліотеки Kodi"
+  },
+  "step_sent": {
+    "message": "Надіслано до mvget"
+  },
+  "trouble_setup": {
+    "message": "До якого Kodi надсилати?"
+  },
+  "fix_setup": {
+    "message": "Один раз введіть адресу свого Kodi, а далі досить натиснути тут."
+  },
+  "trouble_permission": {
+    "message": "Firefox не має дозволу з'єднуватися з $1."
+  },
+  "fix_permission": {
+    "message": "Натисніть «Зберегти й перевірити» в налаштуваннях і виберіть «Дозволити», коли Firefox запитає."
+  },
+  "trouble_unreachable": {
+    "message": "Kodi не відповідає за адресою $1."
+  },
+  "fix_unreachable": {
+    "message": "Чи воно ввімкнене, і чи правильна адреса? У Kodi має бути ввімкнено Налаштування > Служби > Керування > Дозволити віддалене керування через HTTP."
+  },
+  "trouble_login": {
+    "message": "Kodi не приймає це ім'я користувача й пароль."
+  },
+  "fix_login": {
+    "message": "Правильні є в Kodi: Налаштування > Служби > Керування."
+  },
+  "trouble_notkodi": {
+    "message": "За адресою $1 щось відповідає, але це не Kodi."
+  },
+  "fix_notkodi": {
+    "message": "Перевірте порт: Kodi показує його в Налаштування > Служби > Керування."
+  },
+  "trouble_missing": {
+    "message": "На цьому Kodi ще немає доповнення YouTube Cast Receiver."
+  },
+  "fix_missing": {
+    "message": "Саме воно зберігає відео. Встановіть його один раз із його репозиторію та спробуйте знову."
+  },
+  "trouble_disabled": {
+    "message": "Доповнення YouTube Cast Receiver вимкнено в Kodi."
+  },
+  "fix_disabled": {
+    "message": "Саме воно зберігає відео, тож має бути ввімкнене."
+  },
+  "trouble_old": {
+    "message": "YouTube Cast Receiver $1 на Kodi ще не приймає посилань."
+  },
+  "fix_old": {
+    "message": "Оновіть його в доповненнях Kodi до версії 0.13.0 або новішої та спробуйте знову."
+  },
+  "trouble_starting": {
+    "message": "YouTube Cast Receiver ще не працює."
+  },
+  "fix_starting": {
+    "message": "Можливо, Kodi щойно запустилося. Спробуйте за кілька секунд; якщо не допоможе, перезапустіть Kodi."
+  },
+  "trouble_silent": {
+    "message": "Kodi це отримало, але YouTube Cast Receiver не відповів."
+  },
+  "fix_silent": {
+    "message": "Погляньте на телевізор, можливо, там чекає запитання. Якщо ні, спробуйте ще раз."
+  },
+  "trouble_engine": {
+    "message": "У Kodi бракує доповнення yt-dlp, яке завантажує відео."
+  },
+  "fix_engine": {
+    "message": "Телевізор питає, чи встановити його. Погодьтеся там і спробуйте знову."
+  },
+  "trouble_cancelled": {
+    "message": "На запитання Kodi на телевізорі відповіли «ні»."
+  },
+  "fix_cancelled": {
+    "message": "Спробуйте ще раз, і воно запитає знову."
+  },
+  "trouble_link": {
+    "message": "Це посилання не веде до відео на YouTube."
+  },
+  "fix_link": {
+    "message": "Відкрийте саме відео та спробуйте звідти."
+  },
+  "trouble_other": {
+    "message": "Не вийшло."
+  },
+  "fix_other": {
+    "message": "Спробуйте ще раз. Більше є в журналі Kodi: $1"
+  },
+  "noteAskedTitle": {
+    "message": "Уже прямує до Kodi"
+  },
+  "noteStarted": {
+    "message": "Kodi вже зберігає його."
+  },
+  "noteWaiting": {
+    "message": "Перед ним у черзі: $1"
+  },
+  "noteDuplicate": {
+    "message": "Воно вже в черзі."
+  },
+  "noteFolderTitle": {
+    "message": "Погляньте на телевізор"
+  },
+  "noteSavedBeforeTitle": {
+    "message": "Уже в бібліотеці"
+  },
+  "noteSavedBefore": {
+    "message": "$1. Натисніть тут, щоб зберегти ще раз."
+  },
+  "noteDoneTitle": {
+    "message": "У бібліотеці Kodi"
+  },
+  "noteHalfTitle": {
+    "message": "Збережено, але не в бібліотеці"
+  },
+  "noteFailedTitle": {
+    "message": "Не збережено"
+  },
+  "optionsIntro": {
+    "message": "Зберігає відео з YouTube у бібліотеку кліпів вашого Kodi. Роботу виконує доповнення YouTube Cast Receiver на Kodi."
+  },
+  "address": {
+    "message": "Адреса Kodi"
+  },
+  "addressHint": {
+    "message": "Ім'я або IP-адреса, з портом, якщо це не 8080."
+  },
+  "user": {
+    "message": "Ім'я користувача"
+  },
+  "password": {
+    "message": "Пароль"
+  },
+  "passwordHint": {
+    "message": "Ті, що для віддаленого керування через HTTP. Вони лишаються в цьому профілі Firefox і надходять лише до вашого Kodi."
+  },
+  "oneClick": {
+    "message": "Один клік зберігає"
+  },
+  "oneClickHint": {
+    "message": "Якщо вимкнено, кнопка відкриває віконце з «Зберегти»."
+  },
+  "saveSettings": {
+    "message": "Зберегти й перевірити"
+  },
+  "badAddress": {
+    "message": "Це не адреса. Вона має такий вигляд: 192.168.1.20 або mediaserver:8080."
+  },
+  "checking": {
+    "message": "Запитую Kodi…"
+  },
+  "works": {
+    "message": "Працює: $1 відповідає, з YouTube Cast Receiver $2."
+  },
+  "howTitle": {
+    "message": "Як зберегти відео"
+  },
+  "howButton": {
+    "message": "Натисніть кнопку на панелі інструментів, коли відео відкрите. Якщо її не видно, вона під значком пазла."
+  },
+  "howMenu": {
+    "message": "Або клацніть правою кнопкою посилання на відео чи його вкладку й виберіть «Зберегти в бібліотеку Kodi»."
+  },
+  "howShortcut": {
+    "message": "Або натисніть $1."
+  },
+  "howNoShortcut": {
+    "message": "Комбінацію клавіш можна задати в додатках Firefox, у «Керувати комбінаціями клавіш розширень»."
+  },
+  "trouble_httpsonly": {
+    "message": "Режим лише HTTPS у Firefox не дає з'єднатися з Kodi за іменем."
+  },
+  "fix_httpsonly": {
+    "message": "Kodi відповідає за адресою $1, а таку адресу Firefox пропускає."
+  },
+  "useIp": {
+    "message": "Використати $1"
+  }
+}

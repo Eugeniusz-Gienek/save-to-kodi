@@ -1,0 +1,269 @@
+{
+  "description": {
+    "message": "Zapisuje oglądany film z YouTube w bibliotece teledysków twojego Kodi. Jedno kliknięcie, przez dodatek YouTube Cast Receiver do Kodi."
+  },
+  "button": {
+    "message": "Zapisz w bibliotece Kodi"
+  },
+  "menu": {
+    "message": "Zapisz w bibliotece Kodi"
+  },
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "openSettings": {
+    "message": "Otwórz ustawienia"
+  },
+  "queue": {
+    "message": "W kolejce"
+  },
+  "recent": {
+    "message": "Zakończone"
+  },
+  "noVideo": {
+    "message": "W tej karcie nie ma filmu z YouTube"
+  },
+  "noVideoHint": {
+    "message": "Otwórz film i kliknij tutaj jeszcze raz albo kliknij prawym przyciskiem link do filmu."
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "saveAgain": {
+    "message": "Zapisz jeszcze raz"
+  },
+  "asking": {
+    "message": "Pytam Kodi…"
+  },
+  "folder": {
+    "message": "Kodi pyta na telewizorze, który folder jest twoją biblioteką. Wybierz go tam; pyta tylko ten jeden raz."
+  },
+  "saved": {
+    "message": "W bibliotece"
+  },
+  "stopped": {
+    "message": "Nie zapisano, zatrzymano"
+  },
+  "savedBefore": {
+    "message": "Jest już w bibliotece jako $1"
+  },
+  "stop": {
+    "message": "Zatrzymaj zapisywanie"
+  },
+  "takeOff": {
+    "message": "Usuń z kolejki"
+  },
+  "takeOffShort": {
+    "message": "Stop"
+  },
+  "tryAgain": {
+    "message": "Spróbuj ponownie"
+  },
+  "howToInstall": {
+    "message": "Jak go zainstalować"
+  },
+  "turnOn": {
+    "message": "Włącz go"
+  },
+  "waiting": {
+    "message": "Czeka na swoją kolej"
+  },
+  "step_looking": {
+    "message": "Wyszukiwanie"
+  },
+  "step_video": {
+    "message": "Pobieranie obrazu"
+  },
+  "step_audio": {
+    "message": "Pobieranie dźwięku"
+  },
+  "step_convert": {
+    "message": "Konwersja do HEVC"
+  },
+  "step_repack": {
+    "message": "Pakowanie do MKV"
+  },
+  "step_tagging": {
+    "message": "Tagowanie"
+  },
+  "step_library": {
+    "message": "Dodawanie do biblioteki Kodi"
+  },
+  "step_sent": {
+    "message": "Wysłano do mvget"
+  },
+  "trouble_setup": {
+    "message": "Do którego Kodi ma trafiać?"
+  },
+  "fix_setup": {
+    "message": "Wpisz raz adres swojego Kodi, potem wystarczy kliknąć tutaj."
+  },
+  "trouble_permission": {
+    "message": "Firefox nie ma pozwolenia na łączenie się z $1."
+  },
+  "fix_permission": {
+    "message": "Naciśnij Zapisz i sprawdź w ustawieniach i wybierz Zezwól, gdy Firefox zapyta."
+  },
+  "trouble_unreachable": {
+    "message": "Kodi nie odpowiada pod adresem $1."
+  },
+  "fix_unreachable": {
+    "message": "Czy jest włączone, a adres się zgadza? W Kodi musi być włączone Ustawienia > Usługi > Sterowanie > Zezwalaj na zdalne sterowanie przez HTTP."
+  },
+  "trouble_login": {
+    "message": "Kodi nie przyjmuje tej nazwy użytkownika i hasła."
+  },
+  "fix_login": {
+    "message": "Właściwe znajdziesz w Kodi: Ustawienia > Usługi > Sterowanie."
+  },
+  "trouble_notkodi": {
+    "message": "Pod adresem $1 coś odpowiada, ale to nie Kodi."
+  },
+  "fix_notkodi": {
+    "message": "Sprawdź port: Kodi pokazuje go w Ustawienia > Usługi > Sterowanie."
+  },
+  "trouble_missing": {
+    "message": "Na tym Kodi nie ma jeszcze dodatku YouTube Cast Receiver."
+  },
+  "fix_missing": {
+    "message": "To on zapisuje filmy. Zainstaluj go raz z jego repozytorium i spróbuj ponownie."
+  },
+  "trouble_disabled": {
+    "message": "Dodatek YouTube Cast Receiver jest wyłączony w Kodi."
+  },
+  "fix_disabled": {
+    "message": "To on zapisuje filmy, więc musi być włączony."
+  },
+  "trouble_old": {
+    "message": "YouTube Cast Receiver $1 na Kodi nie przyjmuje jeszcze linków."
+  },
+  "fix_old": {
+    "message": "Zaktualizuj go w dodatkach Kodi do wersji 0.13.0 lub nowszej i spróbuj ponownie."
+  },
+  "trouble_starting": {
+    "message": "YouTube Cast Receiver jeszcze nie działa."
+  },
+  "fix_starting": {
+    "message": "Może Kodi dopiero się uruchomiło. Spróbuj ponownie za kilka sekund; jeśli to nie pomoże, uruchom Kodi ponownie."
+  },
+  "trouble_silent": {
+    "message": "Kodi to dostało, ale YouTube Cast Receiver nie odpowiedział."
+  },
+  "fix_silent": {
+    "message": "Zerknij na telewizor, może czeka tam pytanie. Jeśli nie, spróbuj ponownie."
+  },
+  "trouble_engine": {
+    "message": "W Kodi brakuje dodatku yt-dlp, który pobiera filmy."
+  },
+  "fix_engine": {
+    "message": "Telewizor pyta, czy go zainstalować. Odpowiedz tam tak i spróbuj ponownie."
+  },
+  "trouble_cancelled": {
+    "message": "Na pytanie Kodi na telewizorze padła odpowiedź: nie."
+  },
+  "fix_cancelled": {
+    "message": "Spróbuj ponownie, a zapyta jeszcze raz."
+  },
+  "trouble_link": {
+    "message": "Ten link nie prowadzi do filmu na YouTube."
+  },
+  "fix_link": {
+    "message": "Otwórz sam film i spróbuj stamtąd."
+  },
+  "trouble_other": {
+    "message": "To się nie udało."
+  },
+  "fix_other": {
+    "message": "Spróbuj ponownie. Więcej jest w logu Kodi: $1"
+  },
+  "noteAskedTitle": {
+    "message": "W drodze do Kodi"
+  },
+  "noteStarted": {
+    "message": "Kodi już to zapisuje."
+  },
+  "noteWaiting": {
+    "message": "Przed nim w kolejce: $1"
+  },
+  "noteDuplicate": {
+    "message": "Jest już w kolejce."
+  },
+  "noteFolderTitle": {
+    "message": "Zerknij na telewizor"
+  },
+  "noteSavedBeforeTitle": {
+    "message": "Jest już w bibliotece"
+  },
+  "noteSavedBefore": {
+    "message": "$1. Kliknij tutaj, żeby zapisać jeszcze raz."
+  },
+  "noteDoneTitle": {
+    "message": "W bibliotece Kodi"
+  },
+  "noteHalfTitle": {
+    "message": "Zapisano, ale nie ma go w bibliotece"
+  },
+  "noteFailedTitle": {
+    "message": "Nie zapisano"
+  },
+  "optionsIntro": {
+    "message": "Zapisuje filmy z YouTube w bibliotece teledysków twojego Kodi. Pracę wykonuje dodatek YouTube Cast Receiver na Kodi."
+  },
+  "address": {
+    "message": "Adres Kodi"
+  },
+  "addressHint": {
+    "message": "Nazwa albo adres IP, z portem, jeśli to nie 8080."
+  },
+  "user": {
+    "message": "Nazwa użytkownika"
+  },
+  "password": {
+    "message": "Hasło"
+  },
+  "passwordHint": {
+    "message": "Te do zdalnego sterowania przez HTTP. Zostają w tym profilu Firefoksa i trafiają tylko do twojego Kodi."
+  },
+  "oneClick": {
+    "message": "Jedno kliknięcie zapisuje"
+  },
+  "oneClickHint": {
+    "message": "Gdy wyłączone, przycisk otwiera okienko z przyciskiem Zapisz."
+  },
+  "saveSettings": {
+    "message": "Zapisz i sprawdź"
+  },
+  "badAddress": {
+    "message": "To nie jest adres. Wygląda tak: 192.168.1.20 albo mediaserver:8080."
+  },
+  "checking": {
+    "message": "Pytam Kodi…"
+  },
+  "works": {
+    "message": "Działa: $1 odpowiada, z YouTube Cast Receiver $2."
+  },
+  "howTitle": {
+    "message": "Zapisywanie filmu"
+  },
+  "howButton": {
+    "message": "Kliknij przycisk na pasku narzędzi, gdy film jest otwarty. Jeśli go nie widać, jest pod ikoną puzzla."
+  },
+  "howMenu": {
+    "message": "Albo kliknij prawym przyciskiem link do filmu lub jego kartę i wybierz Zapisz w bibliotece Kodi."
+  },
+  "howShortcut": {
+    "message": "Albo naciśnij $1."
+  },
+  "howNoShortcut": {
+    "message": "Skrót klawiszowy można ustawić w dodatkach Firefoksa, w Zarządzaj skrótami rozszerzeń."
+  },
+  "trouble_httpsonly": {
+    "message": "Tryb używania wyłącznie protokołu HTTPS w Firefoksie nie pozwala łączyć się z Kodi po nazwie."
+  },
+  "fix_httpsonly": {
+    "message": "Kodi odpowiada pod adresem $1, a taki adres Firefox przepuszcza."
+  },
+  "useIp": {
+    "message": "Użyj $1"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "description": {
+    "message": "Saves the YouTube video you're watching to your Kodi's music video library. One click, through the YouTube Cast Receiver add-on for Kodi."
+  },
+  "button": {
+    "message": "Save to Kodi's library"
+  },
+  "menu": {
+    "message": "Save to Kodi's library"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "openSettings": {
+    "message": "Open the settings"
+  },
+  "queue": {
+    "message": "In the queue"
+  },
+  "recent": {
+    "message": "Finished"
+  },
+  "noVideo": {
+    "message": "No YouTube video in this tab"
+  },
+  "noVideoHint": {
+    "message": "Open a video and click here again, or right-click a link to one."
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saveAgain": {
+    "message": "Save it again"
+  },
+  "asking": {
+    "message": "Asking Kodi…"
+  },
+  "folder": {
+    "message": "Kodi asks on the TV which folder is your library. Choose it there; it's only asked this once."
+  },
+  "saved": {
+    "message": "In the library"
+  },
+  "stopped": {
+    "message": "Not saved, you stopped it"
+  },
+  "savedBefore": {
+    "message": "Already in the library as $1"
+  },
+  "stop": {
+    "message": "Stop saving"
+  },
+  "takeOff": {
+    "message": "Take it off the queue"
+  },
+  "takeOffShort": {
+    "message": "Stop"
+  },
+  "tryAgain": {
+    "message": "Try again"
+  },
+  "howToInstall": {
+    "message": "How to install it"
+  },
+  "turnOn": {
+    "message": "Turn it on"
+  },
+  "waiting": {
+    "message": "Waiting its turn"
+  },
+  "step_looking": {
+    "message": "Looking it up"
+  },
+  "step_video": {
+    "message": "Downloading the video"
+  },
+  "step_audio": {
+    "message": "Downloading the sound"
+  },
+  "step_convert": {
+    "message": "Converting to HEVC"
+  },
+  "step_repack": {
+    "message": "Packing it into MKV"
+  },
+  "step_tagging": {
+    "message": "Tagging it"
+  },
+  "step_library": {
+    "message": "Adding it to Kodi's library"
+  },
+  "step_sent": {
+    "message": "Sent to mvget"
+  },
+  "trouble_setup": {
+    "message": "Which Kodi should it go to?"
+  },
+  "fix_setup": {
+    "message": "Enter your Kodi's address once, then a click here is enough."
+  },
+  "trouble_permission": {
+    "message": "Firefox isn't allowed to talk to $1."
+  },
+  "fix_permission": {
+    "message": "Press Save and check in the settings and choose Allow when Firefox asks."
+  },
+  "trouble_unreachable": {
+    "message": "Kodi doesn't answer at $1."
+  },
+  "fix_unreachable": {
+    "message": "Is it on, and is the address right? In Kodi, Settings > Services > Control > Allow remote control via HTTP has to be on."
+  },
+  "trouble_login": {
+    "message": "Kodi doesn't accept this user name and password."
+  },
+  "fix_login": {
+    "message": "The right ones are in Kodi under Settings > Services > Control."
+  },
+  "trouble_notkodi": {
+    "message": "Something answers at $1, but it isn't Kodi."
+  },
+  "fix_notkodi": {
+    "message": "Check the port: Kodi shows it under Settings > Services > Control."
+  },
+  "trouble_missing": {
+    "message": "The YouTube Cast Receiver add-on isn't on this Kodi yet."
+  },
+  "fix_missing": {
+    "message": "It does the saving. Install it once from its repository, then try again."
+  },
+  "trouble_disabled": {
+    "message": "The YouTube Cast Receiver add-on is switched off in Kodi."
+  },
+  "fix_disabled": {
+    "message": "It does the saving, so it has to be on."
+  },
+  "trouble_old": {
+    "message": "YouTube Cast Receiver $1 on Kodi can't take links yet."
+  },
+  "fix_old": {
+    "message": "Update it in Kodi's add-ons to 0.13.0 or newer, then try again."
+  },
+  "trouble_starting": {
+    "message": "YouTube Cast Receiver isn't running yet."
+  },
+  "fix_starting": {
+    "message": "Kodi may have just started. Try again in a few seconds; if that doesn't help, restart Kodi."
+  },
+  "trouble_silent": {
+    "message": "Kodi got it, but YouTube Cast Receiver didn't answer."
+  },
+  "fix_silent": {
+    "message": "Have a look at the TV, maybe a question waits there. Otherwise try again."
+  },
+  "trouble_engine": {
+    "message": "Kodi is missing the yt-dlp add-on that downloads the videos."
+  },
+  "fix_engine": {
+    "message": "The TV asks whether to install it. Say yes there, then try again."
+  },
+  "trouble_cancelled": {
+    "message": "Kodi's question on the TV was answered with no."
+  },
+  "fix_cancelled": {
+    "message": "Try again, and it asks once more."
+  },
+  "trouble_link": {
+    "message": "That link doesn't lead to a YouTube video."
+  },
+  "fix_link": {
+    "message": "Open the video itself and try from there."
+  },
+  "trouble_other": {
+    "message": "That didn't work."
+  },
+  "fix_other": {
+    "message": "Try again. Kodi's log says more: $1"
+  },
+  "noteAskedTitle": {
+    "message": "On its way to Kodi"
+  },
+  "noteStarted": {
+    "message": "Kodi is saving it now."
+  },
+  "noteWaiting": {
+    "message": "Before it in the queue: $1"
+  },
+  "noteDuplicate": {
+    "message": "It's in the queue already."
+  },
+  "noteFolderTitle": {
+    "message": "Have a look at the TV"
+  },
+  "noteSavedBeforeTitle": {
+    "message": "Already in the library"
+  },
+  "noteSavedBefore": {
+    "message": "$1. Click here to save it again."
+  },
+  "noteDoneTitle": {
+    "message": "In Kodi's library"
+  },
+  "noteHalfTitle": {
+    "message": "Saved, but not in the library"
+  },
+  "noteFailedTitle": {
+    "message": "Not saved"
+  },
+  "optionsIntro": {
+    "message": "Saves YouTube videos to your Kodi's music video library. The YouTube Cast Receiver add-on on Kodi does the work."
+  },
+  "address": {
+    "message": "Kodi's address"
+  },
+  "addressHint": {
+    "message": "Name or IP address, with the port if it isn't 8080."
+  },
+  "user": {
+    "message": "User name"
+  },
+  "password": {
+    "message": "Password"
+  },
+  "passwordHint": {
+    "message": "The ones for remote control via HTTP. They stay in this Firefox profile and go only to your Kodi."
+  },
+  "oneClick": {
+    "message": "One click saves"
+  },
+  "oneClickHint": {
+    "message": "Switched off, the button opens a window with Save in it."
+  },
+  "saveSettings": {
+    "message": "Save and check"
+  },
+  "badAddress": {
+    "message": "That isn't an address. It looks like 192.168.1.20 or mediaserver:8080."
+  },
+  "checking": {
+    "message": "Asking Kodi…"
+  },
+  "works": {
+    "message": "It works: $1 answers, with YouTube Cast Receiver $2."
+  },
+  "howTitle": {
+    "message": "Saving a video"
+  },
+  "howButton": {
+    "message": "Click the button in the toolbar while the video is open. If you don't see it, it's under the puzzle piece."
+  },
+  "howMenu": {
+    "message": "Or right-click a link to a video, or its tab, and choose Save to Kodi's library."
+  },
+  "howShortcut": {
+    "message": "Or press $1."
+  },
+  "howNoShortcut": {
+    "message": "A keyboard shortcut can be set in Firefox's add-ons, under Manage Extension Shortcuts."
+  },
+  "trouble_httpsonly": {
+    "message": "Firefox's HTTPS-Only Mode keeps it from reaching Kodi by name."
+  },
+  "fix_httpsonly": {
+    "message": "Kodi answers at $1, and Firefox lets that through."
+  },
+  "useIp": {
+    "message": "Use $1"
+  }
+}

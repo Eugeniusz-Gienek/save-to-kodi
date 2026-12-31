@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="color-scheme" content="light dark">
+  <title>Save to Kodi</title>
+  <link rel="icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body class="options">
+  <main>
+    <h1><img src="icons/icon.svg" alt="" width="40" height="40"> Save to Kodi</h1>
+    <p data-text="optionsIntro"></p>
+    <form>
+      <label for="address" data-text="address"></label>
+      <input id="address" type="text" required spellcheck="false" autocapitalize="off" placeholder="192.168.1.20:8080">
+      <p class="hint" data-text="addressHint"></p>
+      <div class="pair">
+        <div><label for="user" data-text="user"></label>
+          <input id="user" type="text" spellcheck="false" autocapitalize="off" autocomplete="off"></div>
+        <div><label for="password" data-text="password"></label>
+          <input id="password" type="password" autocomplete="off"></div>
+      </div>
+      <p class="hint" data-text="passwordHint"></p>
+      <div class="check"><input id="oneClick" type="checkbox"><label for="oneClick" data-text="oneClick"></label></div>
+      <p class="hint" data-text="oneClickHint"></p>
+      <div class="buttons"><button class="primary" data-text="saveSettings"></button></div>
+    </form>
+    <section id="result" aria-live="polite"></section>
+    <section>
+      <h2 data-text="howTitle"></h2>
+      <ul class="plain">
+        <li data-text="howButton"></li>
+        <li data-text="howMenu"></li>
+        <li id="shortcut"></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

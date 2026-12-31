@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Save to Kodi</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body class="popup">
+  <main>
+    <section id="now" aria-live="polite"></section>
+    <section id="waiting" hidden>
+      <h2 data-text="queue"></h2>
+      <ul></ul>
+    </section>
+    <section id="done" hidden>
+      <h2 data-text="recent"></h2>
+      <ul></ul>
+    </section>
+  </main>
+  <footer><button id="settings" class="link" data-text="settings"></button></footer>
+</body>
+</html>

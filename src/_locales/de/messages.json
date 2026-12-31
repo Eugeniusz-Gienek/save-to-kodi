@@ -1,0 +1,269 @@
+{
+  "description": {
+    "message": "Speichert das YouTube-Video, das du gerade schaust, in die Musikvideo-Bibliothek deines Kodi. Ein Klick, über das Kodi-Add-on YouTube Cast Receiver."
+  },
+  "button": {
+    "message": "In Kodis Bibliothek speichern"
+  },
+  "menu": {
+    "message": "In Kodis Bibliothek speichern"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "openSettings": {
+    "message": "Einstellungen öffnen"
+  },
+  "queue": {
+    "message": "In der Warteschlange"
+  },
+  "recent": {
+    "message": "Fertig"
+  },
+  "noVideo": {
+    "message": "Kein YouTube-Video in diesem Tab"
+  },
+  "noVideoHint": {
+    "message": "Öffne ein Video und klicke noch einmal hier, oder klicke mit rechts auf einen Link zu einem."
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "saveAgain": {
+    "message": "Noch einmal speichern"
+  },
+  "asking": {
+    "message": "Kodi wird gefragt…"
+  },
+  "folder": {
+    "message": "Kodi fragt am Fernseher, welcher Ordner deine Bibliothek ist. Wähle ihn dort aus; das wird nur dieses eine Mal gefragt."
+  },
+  "saved": {
+    "message": "In der Bibliothek"
+  },
+  "stopped": {
+    "message": "Nicht gespeichert, du hast es angehalten"
+  },
+  "savedBefore": {
+    "message": "Schon in der Bibliothek als $1"
+  },
+  "stop": {
+    "message": "Speichern anhalten"
+  },
+  "takeOff": {
+    "message": "Aus der Warteschlange nehmen"
+  },
+  "takeOffShort": {
+    "message": "Stopp"
+  },
+  "tryAgain": {
+    "message": "Erneut versuchen"
+  },
+  "howToInstall": {
+    "message": "So wird es installiert"
+  },
+  "turnOn": {
+    "message": "Einschalten"
+  },
+  "waiting": {
+    "message": "Wartet, bis es dran ist"
+  },
+  "step_looking": {
+    "message": "Wird gesucht"
+  },
+  "step_video": {
+    "message": "Bild wird heruntergeladen"
+  },
+  "step_audio": {
+    "message": "Ton wird heruntergeladen"
+  },
+  "step_convert": {
+    "message": "Umwandlung in HEVC"
+  },
+  "step_repack": {
+    "message": "Verpacken in MKV"
+  },
+  "step_tagging": {
+    "message": "Taggen"
+  },
+  "step_library": {
+    "message": "Wird in Kodis Bibliothek aufgenommen"
+  },
+  "step_sent": {
+    "message": "An mvget geschickt"
+  },
+  "trouble_setup": {
+    "message": "An welches Kodi soll es gehen?"
+  },
+  "fix_setup": {
+    "message": "Gib einmal die Adresse deines Kodi ein, danach reicht ein Klick hier."
+  },
+  "trouble_permission": {
+    "message": "Firefox darf nicht mit $1 sprechen."
+  },
+  "fix_permission": {
+    "message": "Drücke in den Einstellungen auf Speichern und prüfen und wähle Erlauben, wenn Firefox fragt."
+  },
+  "trouble_unreachable": {
+    "message": "Kodi antwortet nicht unter $1."
+  },
+  "fix_unreachable": {
+    "message": "Ist es an, und stimmt die Adresse? In Kodi muss Einstellungen > Dienste > Steuerung > Steuerung über HTTP erlauben eingeschaltet sein."
+  },
+  "trouble_login": {
+    "message": "Kodi nimmt diesen Benutzernamen und dieses Passwort nicht an."
+  },
+  "fix_login": {
+    "message": "Die richtigen stehen in Kodi unter Einstellungen > Dienste > Steuerung."
+  },
+  "trouble_notkodi": {
+    "message": "Unter $1 antwortet etwas, aber nicht Kodi."
+  },
+  "fix_notkodi": {
+    "message": "Prüfe den Port: Kodi zeigt ihn unter Einstellungen > Dienste > Steuerung."
+  },
+  "trouble_missing": {
+    "message": "Auf diesem Kodi fehlt noch das Add-on YouTube Cast Receiver."
+  },
+  "fix_missing": {
+    "message": "Es übernimmt das Speichern. Installiere es einmal aus seinem Repository und versuche es dann erneut."
+  },
+  "trouble_disabled": {
+    "message": "Das Add-on YouTube Cast Receiver ist in Kodi ausgeschaltet."
+  },
+  "fix_disabled": {
+    "message": "Es übernimmt das Speichern, muss also eingeschaltet sein."
+  },
+  "trouble_old": {
+    "message": "YouTube Cast Receiver $1 auf Kodi nimmt noch keine Links an."
+  },
+  "fix_old": {
+    "message": "Aktualisiere es in Kodis Add-ons auf 0.13.0 oder neuer und versuche es dann erneut."
+  },
+  "trouble_starting": {
+    "message": "YouTube Cast Receiver läuft noch nicht."
+  },
+  "fix_starting": {
+    "message": "Vielleicht ist Kodi gerade erst gestartet. Versuche es in ein paar Sekunden erneut; hilft das nicht, starte Kodi neu."
+  },
+  "trouble_silent": {
+    "message": "Kodi hat es bekommen, aber YouTube Cast Receiver hat nicht geantwortet."
+  },
+  "fix_silent": {
+    "message": "Schau auf den Fernseher, vielleicht wartet dort eine Frage. Sonst versuche es erneut."
+  },
+  "trouble_engine": {
+    "message": "Kodi fehlt das Add-on yt-dlp, das die Videos herunterlädt."
+  },
+  "fix_engine": {
+    "message": "Der Fernseher fragt, ob es installiert werden soll. Sag dort Ja und versuche es dann erneut."
+  },
+  "trouble_cancelled": {
+    "message": "Kodis Frage am Fernseher wurde mit Nein beantwortet."
+  },
+  "fix_cancelled": {
+    "message": "Versuche es erneut, dann fragt es noch einmal."
+  },
+  "trouble_link": {
+    "message": "Dieser Link führt zu keinem YouTube-Video."
+  },
+  "fix_link": {
+    "message": "Öffne das Video selbst und versuche es von dort."
+  },
+  "trouble_other": {
+    "message": "Das hat nicht geklappt."
+  },
+  "fix_other": {
+    "message": "Versuche es erneut. Mehr steht in Kodis Log: $1"
+  },
+  "noteAskedTitle": {
+    "message": "Unterwegs zu Kodi"
+  },
+  "noteStarted": {
+    "message": "Kodi speichert es jetzt."
+  },
+  "noteWaiting": {
+    "message": "Davor in der Warteschlange: $1"
+  },
+  "noteDuplicate": {
+    "message": "Es ist schon in der Warteschlange."
+  },
+  "noteFolderTitle": {
+    "message": "Schau auf den Fernseher"
+  },
+  "noteSavedBeforeTitle": {
+    "message": "Schon in der Bibliothek"
+  },
+  "noteSavedBefore": {
+    "message": "$1. Klicke hier, um es noch einmal zu speichern."
+  },
+  "noteDoneTitle": {
+    "message": "In Kodis Bibliothek"
+  },
+  "noteHalfTitle": {
+    "message": "Gespeichert, aber nicht in der Bibliothek"
+  },
+  "noteFailedTitle": {
+    "message": "Nicht gespeichert"
+  },
+  "optionsIntro": {
+    "message": "Speichert YouTube-Videos in die Musikvideo-Bibliothek deines Kodi. Die Arbeit macht das Add-on YouTube Cast Receiver auf Kodi."
+  },
+  "address": {
+    "message": "Kodis Adresse"
+  },
+  "addressHint": {
+    "message": "Name oder IP-Adresse, mit Port, wenn es nicht 8080 ist."
+  },
+  "user": {
+    "message": "Benutzername"
+  },
+  "password": {
+    "message": "Passwort"
+  },
+  "passwordHint": {
+    "message": "Die für die Steuerung über HTTP. Sie bleiben in diesem Firefox-Profil und gehen nur an dein Kodi."
+  },
+  "oneClick": {
+    "message": "Ein Klick speichert"
+  },
+  "oneClickHint": {
+    "message": "Ausgeschaltet öffnet die Schaltfläche ein Fenster mit Speichern darin."
+  },
+  "saveSettings": {
+    "message": "Speichern und prüfen"
+  },
+  "badAddress": {
+    "message": "Das ist keine Adresse. Sie sieht so aus: 192.168.1.20 oder mediaserver:8080."
+  },
+  "checking": {
+    "message": "Kodi wird gefragt…"
+  },
+  "works": {
+    "message": "Es klappt: $1 antwortet, mit YouTube Cast Receiver $2."
+  },
+  "howTitle": {
+    "message": "Ein Video speichern"
+  },
+  "howButton": {
+    "message": "Klicke auf die Schaltfläche in der Symbolleiste, während das Video offen ist. Wenn du sie nicht siehst, steckt sie hinter dem Puzzleteil."
+  },
+  "howMenu": {
+    "message": "Oder klicke mit rechts auf einen Link zu einem Video oder auf seinen Tab und wähle In Kodis Bibliothek speichern."
+  },
+  "howShortcut": {
+    "message": "Oder drücke $1."
+  },
+  "howNoShortcut": {
+    "message": "Ein Tastenkürzel lässt sich in Firefox' Add-ons unter Tastenkombinationen von Erweiterungen verwalten festlegen."
+  },
+  "trouble_httpsonly": {
+    "message": "Der Nur-HTTPS-Modus von Firefox verhindert, dass Kodi über seinen Namen erreicht wird."
+  },
+  "fix_httpsonly": {
+    "message": "Kodi antwortet unter $1, und das lässt Firefox durch."
+  },
+  "useIp": {
+    "message": "$1 verwenden"
+  }
+}
