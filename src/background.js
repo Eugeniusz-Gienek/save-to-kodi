@@ -5,7 +5,7 @@
 // the number on the button and the note at the end. Kodi goes on by itself when Firefox is closed.
 
 import { Kodi, Trouble, settings } from "./kodi.js";
-import { linkTo, titleOf, videoId } from "./youtube.js";
+import { linkTo, titleFromPlayer, videoId } from "./youtube.js";
 import { text, troubleText } from "./words.js";
 
 const LINKS = ["youtube.com/watch*", "youtube.com/shorts/*", "youtube.com/live/*", "youtu.be/*"]
@@ -17,14 +17,16 @@ let following = null;
 
 // --- asking for a save, from the popup or the menu
 
-async function save(video) {
+/** video: {id, tabId (where it's open, if it is), again}. Without a title for sure, Kodi asks YouTube for it. */
+async function save({ id, tabId, again = false }) {
   const kodi = await Kodi.fromSettings();
-  const answer = await kodi.save(video, () => {
+  const title = tabId === undefined ? "" : await titleFromPlayer(tabId, id);
+  const answer = await kodi.save({ url: linkTo(id), title, again }, () => {
     for (const popup of popups) popup.postMessage({ folder: true });
     if (!popups.size) note("folder", text("noteFolderTitle"), text("folder"));
   });
   if (answer.answer !== "saved") {
-    await track({ id: answer.id, video: videoId(video.url) });
+    await track({ id: answer.id, video: id });
     follow();
   }
   return answer;
@@ -66,8 +68,8 @@ browser.runtime.onInstalled.addListener(({ reason }) => {
 browser.menus.onClicked.addListener(async (info, tab) => {
   const id = videoId(info.menuItemId === "link" ? info.linkUrl : tab.url);
   if (!id) return;
-  // A link's own text is often just the length of the video, so for those Kodi asks YouTube for the title
-  const video = { url: linkTo(id), title: info.menuItemId === "tab" ? titleOf(tab.title) : "" };
+  // A link's own text isn't used as the title: it's often just the length of the video
+  const video = { id, tabId: info.menuItemId === "tab" ? tab.id : undefined };
   try {
     const answer = await save(video);
     if (answer.answer === "saved") {

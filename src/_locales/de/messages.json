@@ -1,12 +1,12 @@
 {
   "description": {
-    "message": "Speichert das YouTube-Video, das du gerade schaust, in die Musikvideo-Bibliothek deines Kodi. Ein Klick, über das Kodi-Add-on YouTube Cast Receiver."
+    "message": "Lädt das YouTube-Video, das du gerade schaust, in die Musikvideo-Bibliothek deines Kodi, über das Kodi-Add-on YouTube Cast Receiver."
   },
   "button": {
-    "message": "In Kodis Bibliothek speichern"
+    "message": "Auf Kodi herunterladen"
   },
   "menu": {
-    "message": "In Kodis Bibliothek speichern"
+    "message": "Auf Kodi herunterladen"
   },
   "settings": {
     "message": "Einstellungen"
@@ -18,7 +18,7 @@
     "message": "In der Warteschlange"
   },
   "recent": {
-    "message": "Fertig"
+    "message": "Zuletzt fertig"
   },
   "noVideo": {
     "message": "Kein YouTube-Video in diesem Tab"
@@ -27,10 +27,10 @@
     "message": "Öffne ein Video und klicke noch einmal hier, oder klicke mit rechts auf einen Link zu einem."
   },
   "save": {
-    "message": "Speichern"
+    "message": "Auf Kodi herunterladen"
   },
   "saveAgain": {
-    "message": "Noch einmal speichern"
+    "message": "Noch einmal herunterladen"
   },
   "asking": {
     "message": "Kodi wird gefragt…"
@@ -48,13 +48,13 @@
     "message": "Schon in der Bibliothek als $1"
   },
   "stop": {
-    "message": "Speichern anhalten"
+    "message": "Anhalten"
   },
   "takeOff": {
     "message": "Aus der Warteschlange nehmen"
   },
   "takeOffShort": {
-    "message": "Stopp"
+    "message": "Entfernen"
   },
   "tryAgain": {
     "message": "Erneut versuchen"
@@ -96,7 +96,7 @@
     "message": "An welches Kodi soll es gehen?"
   },
   "fix_setup": {
-    "message": "Gib einmal die Adresse deines Kodi ein, danach reicht ein Klick hier."
+    "message": "Gib einmal die Adresse deines Kodi ein, danach können Videos von hier dorthin."
   },
   "trouble_permission": {
     "message": "Firefox darf nicht mit $1 sprechen."
@@ -225,10 +225,10 @@
     "message": "Die für die Steuerung über HTTP. Sie bleiben in diesem Firefox-Profil und gehen nur an dein Kodi."
   },
   "oneClick": {
-    "message": "Ein Klick speichert"
+    "message": "Mit einem Klick herunterladen"
   },
   "oneClickHint": {
-    "message": "Ausgeschaltet öffnet die Schaltfläche ein Fenster mit Speichern darin."
+    "message": "Die Schaltfläche in der Symbolleiste startet dann sofort den Download. Sonst öffnet sie ein kleines Fenster mit Auf Kodi herunterladen und dem, was zuletzt fertig wurde."
   },
   "saveSettings": {
     "message": "Speichern und prüfen"
@@ -243,16 +243,16 @@
     "message": "Es klappt: $1 antwortet, mit YouTube Cast Receiver $2."
   },
   "howTitle": {
-    "message": "Ein Video speichern"
+    "message": "Ein Video herunterladen"
   },
   "howButton": {
-    "message": "Klicke auf die Schaltfläche in der Symbolleiste, während das Video offen ist. Wenn du sie nicht siehst, steckt sie hinter dem Puzzleteil."
+    "message": "Klicke auf die Schaltfläche in der Symbolleiste, während das Video offen ist, und dann auf Auf Kodi herunterladen. Wenn du die Schaltfläche nicht siehst, steckt sie hinter dem Puzzleteil."
   },
   "howMenu": {
-    "message": "Oder klicke mit rechts auf einen Link zu einem Video oder auf seinen Tab und wähle In Kodis Bibliothek speichern."
+    "message": "Oder klicke mit rechts auf einen Link zu einem Video oder auf seinen Tab und wähle Auf Kodi herunterladen."
   },
   "howShortcut": {
-    "message": "Oder drücke $1."
+    "message": "Oder drücke $1, dann Tab und die Eingabetaste."
   },
   "howNoShortcut": {
     "message": "Ein Tastenkürzel lässt sich in Firefox' Add-ons unter Tastenkombinationen von Erweiterungen verwalten festlegen."
@@ -265,5 +265,8 @@
   },
   "useIp": {
     "message": "$1 verwenden"
+  },
+  "nothingYet": {
+    "message": "Noch nichts. Kodi merkt sich hier die letzten zehn, bis es neu gestartet wird."
   }
 }

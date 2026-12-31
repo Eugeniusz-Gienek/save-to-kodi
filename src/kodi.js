@@ -7,7 +7,7 @@
 const RECEIVER = "service.ytcast";
 const NEEDED = "0.13.0"; // the first receiver that takes links
 const VERSION = "ytcast.version", QUEUE = "ytcast.save.queue", ANSWER = "ytcast.save.answer";
-const DEFAULTS = { address: "", user: "", password: "", oneClick: true };
+const DEFAULTS = { address: "", user: "", password: "", oneClick: false };
 
 /** Something is in the way. kind: setup, permission, unreachable, httpsonly, login, notkodi, missing, disabled, old, starting,
  *  silent, engine, cancelled, link; detail: what to put into its text */

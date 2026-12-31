@@ -1,12 +1,12 @@
 {
   "description": {
-    "message": "Zapisuje oglądany film z YouTube w bibliotece teledysków twojego Kodi. Jedno kliknięcie, przez dodatek YouTube Cast Receiver do Kodi."
+    "message": "Pobiera oglądany film z YouTube do biblioteki teledysków twojego Kodi, przez dodatek YouTube Cast Receiver do Kodi."
   },
   "button": {
-    "message": "Zapisz w bibliotece Kodi"
+    "message": "Pobierz do Kodi"
   },
   "menu": {
-    "message": "Zapisz w bibliotece Kodi"
+    "message": "Pobierz do Kodi"
   },
   "settings": {
     "message": "Ustawienia"
@@ -18,7 +18,7 @@
     "message": "W kolejce"
   },
   "recent": {
-    "message": "Zakończone"
+    "message": "Ostatnio zakończone"
   },
   "noVideo": {
     "message": "W tej karcie nie ma filmu z YouTube"
@@ -27,10 +27,10 @@
     "message": "Otwórz film i kliknij tutaj jeszcze raz albo kliknij prawym przyciskiem link do filmu."
   },
   "save": {
-    "message": "Zapisz"
+    "message": "Pobierz do Kodi"
   },
   "saveAgain": {
-    "message": "Zapisz jeszcze raz"
+    "message": "Pobierz jeszcze raz"
   },
   "asking": {
     "message": "Pytam Kodi…"
@@ -48,13 +48,13 @@
     "message": "Jest już w bibliotece jako $1"
   },
   "stop": {
-    "message": "Zatrzymaj zapisywanie"
+    "message": "Zatrzymaj"
   },
   "takeOff": {
     "message": "Usuń z kolejki"
   },
   "takeOffShort": {
-    "message": "Stop"
+    "message": "Usuń"
   },
   "tryAgain": {
     "message": "Spróbuj ponownie"
@@ -96,7 +96,7 @@
     "message": "Do którego Kodi ma trafiać?"
   },
   "fix_setup": {
-    "message": "Wpisz raz adres swojego Kodi, potem wystarczy kliknąć tutaj."
+    "message": "Wpisz raz adres swojego Kodi, a potem możesz stąd wysyłać do niego filmy."
   },
   "trouble_permission": {
     "message": "Firefox nie ma pozwolenia na łączenie się z $1."
@@ -225,10 +225,10 @@
     "message": "Te do zdalnego sterowania przez HTTP. Zostają w tym profilu Firefoksa i trafiają tylko do twojego Kodi."
   },
   "oneClick": {
-    "message": "Jedno kliknięcie zapisuje"
+    "message": "Pobieraj jednym kliknięciem"
   },
   "oneClickHint": {
-    "message": "Gdy wyłączone, przycisk otwiera okienko z przyciskiem Zapisz."
+    "message": "Przycisk na pasku narzędzi od razu zaczyna wtedy pobieranie. Inaczej otwiera okienko z przyciskiem Pobierz do Kodi i ostatnio zakończonymi."
   },
   "saveSettings": {
     "message": "Zapisz i sprawdź"
@@ -243,16 +243,16 @@
     "message": "Działa: $1 odpowiada, z YouTube Cast Receiver $2."
   },
   "howTitle": {
-    "message": "Zapisywanie filmu"
+    "message": "Pobieranie filmu"
   },
   "howButton": {
-    "message": "Kliknij przycisk na pasku narzędzi, gdy film jest otwarty. Jeśli go nie widać, jest pod ikoną puzzla."
+    "message": "Kliknij przycisk na pasku narzędzi, gdy film jest otwarty, a potem Pobierz do Kodi. Jeśli przycisku nie widać, jest pod ikoną puzzla."
   },
   "howMenu": {
-    "message": "Albo kliknij prawym przyciskiem link do filmu lub jego kartę i wybierz Zapisz w bibliotece Kodi."
+    "message": "Albo kliknij prawym przyciskiem link do filmu lub jego kartę i wybierz Pobierz do Kodi."
   },
   "howShortcut": {
-    "message": "Albo naciśnij $1."
+    "message": "Albo naciśnij $1, a potem Tab i Enter."
   },
   "howNoShortcut": {
     "message": "Skrót klawiszowy można ustawić w dodatkach Firefoksa, w Zarządzaj skrótami rozszerzeń."
@@ -265,5 +265,8 @@
   },
   "useIp": {
     "message": "Użyj $1"
+  },
+  "nothingYet": {
+    "message": "Jeszcze nic. Kodi pamięta tu ostatnie dziesięć, aż do ponownego uruchomienia."
   }
 }

@@ -2,16 +2,17 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import { Kodi, Trouble, settings } from "./kodi.js";
-import { linkTo, titleOf, videoId } from "./youtube.js";
+import { titleFromPlayer, titleOf, videoId } from "./youtube.js";
 import { INSTALL, fillIn, fixFor, make, stepText, text, troubleText } from "./words.js";
 
 const $ = (selector) => document.querySelector(selector);
-const RECENT = 3;
 
 let kodi = null;
-let video = null; // the open tab's: {id, url, title}
-let state = { is: "looking" }; // of that video: looking, offer, asking, folder, following, saved, trouble, none
+let video = null; // the open tab's: {id, tabId, title}
+let state = { is: "looking" }; // of that video: looking (at Kodi), offer, asking, folder, following, saved, trouble, none
+let wanted = false; // the download was asked for, so once what was in its way is gone it goes on
 let shownNow = "";
+let drawn = {}; // that video's save as last heard from Kodi: {job, done}
 
 // Tells the background that somebody's looking, so it leaves out the notes
 const port = browser.runtime.connect({ name: "popup" });
@@ -25,7 +26,14 @@ async function start() {
   const chosen = await settings();
   const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
   const id = tab && videoId(tab.url);
-  if (id) video = { id, url: linkTo(id), title: titleOf(tab.title) };
+  if (id) {
+    video = { id, tabId: tab.id, title: "" };
+    titleFromPlayer(tab.id, id).then((title) => {
+      video.title = title;
+      if (title) draw(drawn);
+      else followTabTitle();
+    });
+  }
   if (!chosen.address) {
     show({ is: "trouble", trouble: { kind: "setup" } });
     return;
@@ -33,14 +41,43 @@ async function start() {
   kodi = new Kodi(chosen);
   if (!video) show({ is: "none" });
   else if (chosen.oneClick) await save();
-  else show({ is: "offer" });
+  else await look();
   watch();
 }
 
+/** What there is to do about the open video: nothing yet, it's on its way, or in the library already */
+async function look() {
+  show({ is: "looking" });
+  try {
+    await kodi.receiver();
+    const queue = await kodi.queue();
+    const job = queue.jobs.find((j) => j.video_id === video.id);
+    const done = queue.done.find((j) => j.video_id === video.id && j.state === "done");
+    if (job) show({ is: "following", id: job.id });
+    else if (done) show({ is: "saved", file: done.file || done.title });
+    else show({ is: "offer" });
+    showQueue(queue);
+  } catch (e) {
+    show({ is: "trouble", trouble: { kind: e instanceof Trouble ? e.kind : "other", detail: e.detail || e.message } });
+  }
+}
+
+/** The player doesn't tell the title: the tab's then, which may still be the last video's for some seconds */
+async function followTabTitle() {
+  for (;;) {
+    const tab = await browser.tabs.get(video.tabId).catch(() => null);
+    if (!tab || videoId(tab.url) !== video.id) return;
+    video.title = titleOf(tab.title);
+    draw(drawn);
+    await new Promise((done) => setTimeout(done, 1000));
+  }
+}
+
 async function save(again = false) {
+  wanted = true;
   show({ is: "asking" });
   const { answer, trouble } = await browser.runtime.sendMessage({
-    do: "save", video: { url: video.url, title: video.title, again },
+    do: "save", video: { id: video.id, tabId: video.tabId, again },
   });
   if (trouble) show({ is: "trouble", trouble });
   else if (answer.answer === "saved") show({ is: "saved", file: answer.file });
@@ -52,7 +89,7 @@ async function watch() {
     try {
       showQueue(await kodi.queue());
     } catch (e) {
-      if (e instanceof Trouble && ["none", "offer", "following"].includes(state.is)) {
+      if (e instanceof Trouble && ["none", "offer", "following", "saved"].includes(state.is)) {
         show({ is: "trouble", trouble: { kind: e.kind, detail: e.detail } });
       }
     }
@@ -77,9 +114,13 @@ function show(next) {
 }
 
 /** The part about the open tab. job: its save as Kodi tells it, while there is one */
-function draw({ job = null, done = null }) {
+function draw(news) {
+  drawn = news;
+  const { job = null, done = null } = news;
   const parts = [];
-  if (video && state.is !== "none") parts.push(make("h1", "", job?.title || done?.file || video.title || video.id));
+  // Kodi calls it by its id when YouTube didn't tell the title
+  const names = [done?.file, job?.title, done?.title].filter((name) => name && name !== video?.id);
+  if (video && state.is !== "none") parts.push(make("h1", "", names[0] || video.title || "…"));
   const say = (words, className) => parts.push(make("p", className, words));
   const buttons = [];
   switch (state.is) {
@@ -90,6 +131,7 @@ function draw({ job = null, done = null }) {
     case "offer":
       buttons.push(button("save", () => save(), "primary"));
       break;
+    case "looking":
     case "asking":
       say(text("asking"), "hint");
       break;
@@ -137,17 +179,21 @@ function draw({ job = null, done = null }) {
     parts.push(row);
   }
   // Drawn again only when something changed, or a button would go away under the pointer
-  const now = JSON.stringify([state, job, done]);
+  const now = JSON.stringify([state, job, done, video?.title]);
   if (now === shownNow) return;
   shownNow = now;
+  const focused = document.activeElement;
+  const free = !focused || focused === document.body || $("#now").contains(focused);
   $("#now").replaceChildren(...parts);
+  if (free) $("#now .primary")?.focus({ focusVisible: false }); // Tab and Enter are enough then
   // Its own way to the settings, unless there's a button for that already
   $("footer").hidden = state.is === "trouble" && ["settings", "useIp"].includes(fixFor(state.trouble.kind));
 }
 
 function retry() {
-  if (video) save();
-  else show({ is: "none" });
+  if (!video) show({ is: "none" });
+  else if (wanted) save();
+  else look();
 }
 
 async function turnOn() {
@@ -175,21 +221,34 @@ function showQueue(queue) {
     const row = make("li");
     const words = make("div", "words");
     words.append(make("b", "", job.title), make("span", "hint", stepText(job)));
-    const off = button("takeOffShort", () => cancel(job), "small");
+    const off = button(job.state === "saving" ? "stop" : "takeOffShort", () => cancel(job), "small");
     off.title = text(job.state === "saving" ? "stop" : "takeOff");
     off.setAttribute("aria-label", off.title + ": " + job.title);
     row.append(words, off);
     return row;
   });
-  list($("#done"), queue.done.filter((j) => !mine(j) && j.state !== "cancelled").slice(0, RECENT), (job) => {
+  const finished = queue.done.filter((j) => j.state !== "cancelled" && !(mine(j) && state.is === "following"));
+  list($("#done"), finished, (job) => {
     const row = make("li");
     const words = make("div", "words");
     const good = job.state === "done" && job.in_library !== false;
     words.append(make("b", "", job.file || job.title),
       make("span", good ? "good" : "bad", good ? text("saved") : job.message || text("trouble_other")));
     row.append(words);
+    if (job.at) row.append(make("time", "hint", timeOf(job.at)));
     return row;
   });
+  $("#done").hidden = false; // also when empty, saying so
+  $("#nothing").hidden = finished.length > 0;
+}
+
+/** "03:29", with the day when that wasn't today */
+function timeOf(seconds) {
+  const at = new Date(seconds * 1000);
+  const today = at.toDateString() === new Date().toDateString();
+  return new Intl.DateTimeFormat(browser.i18n.getUILanguage(), {
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23", ...(today ? {} : { day: "numeric", month: "short" }),
+  }).format(at);
 }
 
 function list(section, jobs, row) {

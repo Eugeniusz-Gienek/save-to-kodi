@@ -1,12 +1,12 @@
 {
   "description": {
-    "message": "Saves the YouTube video you're watching to your Kodi's music video library. One click, through the YouTube Cast Receiver add-on for Kodi."
+    "message": "Downloads the YouTube video you're watching to your Kodi's music video library, through the YouTube Cast Receiver add-on for Kodi."
   },
   "button": {
-    "message": "Save to Kodi's library"
+    "message": "Download to Kodi"
   },
   "menu": {
-    "message": "Save to Kodi's library"
+    "message": "Download to Kodi"
   },
   "settings": {
     "message": "Settings"
@@ -18,7 +18,7 @@
     "message": "In the queue"
   },
   "recent": {
-    "message": "Finished"
+    "message": "Finished lately"
   },
   "noVideo": {
     "message": "No YouTube video in this tab"
@@ -27,10 +27,10 @@
     "message": "Open a video and click here again, or right-click a link to one."
   },
   "save": {
-    "message": "Save"
+    "message": "Download to Kodi"
   },
   "saveAgain": {
-    "message": "Save it again"
+    "message": "Download it again"
   },
   "asking": {
     "message": "Asking Kodi…"
@@ -48,13 +48,13 @@
     "message": "Already in the library as $1"
   },
   "stop": {
-    "message": "Stop saving"
+    "message": "Stop"
   },
   "takeOff": {
     "message": "Take it off the queue"
   },
   "takeOffShort": {
-    "message": "Stop"
+    "message": "Remove"
   },
   "tryAgain": {
     "message": "Try again"
@@ -96,7 +96,7 @@
     "message": "Which Kodi should it go to?"
   },
   "fix_setup": {
-    "message": "Enter your Kodi's address once, then a click here is enough."
+    "message": "Enter your Kodi's address once, then videos can go there from here."
   },
   "trouble_permission": {
     "message": "Firefox isn't allowed to talk to $1."
@@ -225,10 +225,10 @@
     "message": "The ones for remote control via HTTP. They stay in this Firefox profile and go only to your Kodi."
   },
   "oneClick": {
-    "message": "One click saves"
+    "message": "Download with one click"
   },
   "oneClickHint": {
-    "message": "Switched off, the button opens a window with Save in it."
+    "message": "The button in the toolbar then starts the download right away. Otherwise it opens a small window with Download to Kodi and what was finished lately."
   },
   "saveSettings": {
     "message": "Save and check"
@@ -243,16 +243,16 @@
     "message": "It works: $1 answers, with YouTube Cast Receiver $2."
   },
   "howTitle": {
-    "message": "Saving a video"
+    "message": "Downloading a video"
   },
   "howButton": {
-    "message": "Click the button in the toolbar while the video is open. If you don't see it, it's under the puzzle piece."
+    "message": "Click the button in the toolbar while the video is open, then Download to Kodi. If you don't see the button, it's under the puzzle piece."
   },
   "howMenu": {
-    "message": "Or right-click a link to a video, or its tab, and choose Save to Kodi's library."
+    "message": "Or right-click a link to a video, or its tab, and choose Download to Kodi."
   },
   "howShortcut": {
-    "message": "Or press $1."
+    "message": "Or press $1, then Tab and Enter."
   },
   "howNoShortcut": {
     "message": "A keyboard shortcut can be set in Firefox's add-ons, under Manage Extension Shortcuts."
@@ -265,5 +265,8 @@
   },
   "useIp": {
     "message": "Use $1"
+  },
+  "nothingYet": {
+    "message": "Nothing yet. Kodi remembers the last ten here until it's restarted."
   }
 }
